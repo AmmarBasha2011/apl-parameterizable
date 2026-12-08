@@ -1,0 +1,20 @@
+{
+  "name": "parameterizable",
+  "package": "parameterizable",
+  "version": "1.0.0",
+  "title": "مكتبة parameterizable — مكتبة parameterizable للغة APL للغة APL",
+  "description": "مكتبة parameterizable للغة APL. كلمات عربية للغة APL تلف حزمة parameterizable.",
+  "entry": "parameterizable_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "parameterizable"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "parameterizable"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-parameterizable"
+}
